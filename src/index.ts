@@ -98,7 +98,7 @@ app.get("/api/services", async (c) => {
     links: {
       ...(primary?.links ?? {}),
       github_twitter_bot: primary?.links.actions,
-      github_pmd: "https://github.com/gliu-nova/prediction-market-divergence",
+      github_pmd: "https://github.com/hastymate/prediction-market-divergence",
       pmd_dashboard: `${pmdBaseUrl(pmdUrl)}/`,
     },
   });

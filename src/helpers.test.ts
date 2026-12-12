@@ -139,7 +139,7 @@ describe("selectPrimaryHeartbeat", () => {
     service_id: "twitter-bot",
     reported_at: "2026-09-08T00:32:18.000Z",
     details: { api_health: { fred: "ok" }, market_memory: { ingested: 1 } },
-    links: { actions: "https://github.com/gliu-nova/twitter-bot/actions" },
+    links: { actions: "https://github.com/hastymate/twitter-bot/actions" },
   });
   const liveBot: StoredHeartbeat = heartbeat({
     service_id: "cross-asset-signal-engine",
@@ -149,7 +149,7 @@ describe("selectPrimaryHeartbeat", () => {
       posts_today: 0,
       market_memory: { ingested: 63, liquidations_mode: "coinalyze+okx", total_events: 11698 },
     },
-    links: { actions: "https://github.com/gliu-nova/Cross-Asset-Signal-Engine/actions" },
+    links: { actions: "https://github.com/hastymate/Cross-Asset-Signal-Engine/actions" },
   });
   const standaloneMm: StoredHeartbeat = heartbeat({
     service_id: "market-memory",
